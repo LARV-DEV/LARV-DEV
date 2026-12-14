@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="64" viewBox="0 0 690 64" role="img" aria-labelledby="title">
+  <title id="title">Inteligencia artificial aplicada, investigación técnica y ciberseguridad en formación</title>
+  <style>
+    .line { font: 700 23px ui-monospace, monospace; text-anchor: middle; fill: #4e9fff; }
+    .two, .three { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .one { animation: first 7.5s ease 1; }
+      .two { animation: second 7.5s ease 1; }
+      .three { animation: third 7.5s ease 1; }
+    }
+    @keyframes first { 0%, 23%, 96%, 100% { opacity: 1 } 30%, 89% { opacity: 0 } }
+    @keyframes second { 0%, 30%, 60%, 100% { opacity: 0 } 36%, 54% { opacity: 1 } }
+    @keyframes third { 0%, 60%, 90%, 100% { opacity: 0 } 66%, 84% { opacity: 1 } }
+  </style>
+  <text class="line one" x="345" y="39">Inteligencia artificial aplicada</text>
+  <text class="line two" x="345" y="39">Investigación técnica</text>
+  <text class="line three" x="345" y="39">Ciberseguridad en formación</text>
+</svg>

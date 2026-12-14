@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="61" viewBox="0 0 670 61" role="img" aria-labelledby="title">
+  <title id="title">Fundamentos, práctica y documentación</title>
+  <style>
+    @keyframes type { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+    @keyframes pulse { 0%, 100% { opacity: 1 } 50% { opacity: .38 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .type { transform-origin: 29px 0; animation: type 1.6s steps(39,end) both; }
+      .cursor { animation: pulse .9s step-end 4; }
+    }
+  </style>
+  <defs><clipPath id="typing"><rect class="type" x="29" width="605" height="61"/></clipPath></defs>
+  <rect x="1" y="1" width="668" height="59" rx="8" fill="#0b162a" stroke="#2f5182"/>
+  <text x="29" y="39" clip-path="url(#typing)" fill="#dceaff" font-family="monospace" font-size="24" font-weight="700">Fundamentos / Práctica / Documentación</text>
+  <rect class="cursor" x="620" y="21" width="8" height="20" fill="#4e9fff"/>
+</svg>

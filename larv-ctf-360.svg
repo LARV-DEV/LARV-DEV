@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="158" viewBox="0 0 760 158" role="img" aria-labelledby="title">
+  <title id="title">Octavo puesto, CTF 2 de Ciberseguridad 360, diciembre de 2026</title>
+  <rect x="1" y="1" width="758" height="156" rx="10" fill="#0b162a" stroke="#31568a" stroke-width="2"/>
+  <path d="M95 14l64 31v67l-64 32-64-32V45z" fill="#112a4b" stroke="#54a4ff" stroke-width="2"/>
+  <text x="96" y="101" fill="#f5f9ff" text-anchor="middle" font-family="sans-serif" font-size="57" font-weight="800">8.º</text>
+  <text x="187" y="48" fill="#74b5ff" font-family="sans-serif" font-size="19" font-weight="700">RESULTADO EN COMPETENCIA</text>
+  <text x="186" y="93" fill="#fff" font-family="sans-serif" font-size="34" font-weight="800">CTF 2 · Ciberseguridad 360</text>
+  <text x="187" y="126" fill="#bdcfea" font-family="sans-serif" font-size="19">Diciembre de 2026</text>
+</svg>
