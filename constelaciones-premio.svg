@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="164" viewBox="0 0 760 164" role="img" aria-labelledby="label">
+  <title id="label">Primer puesto en Territorio INN 2026 por Constelaciones</title>
+  <rect x="1" y="1" width="758" height="162" rx="12" fill="#0b1426" stroke="#294c7c" stroke-width="2"/>
+  <path d="M100 17l62 24v63l-62 43-62-43V41z" fill="#13294b" stroke="#4c96ff" stroke-width="2"/>
+  <text x="100" y="105" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="69" font-weight="800">1º</text>
+  <text x="195" y="54" fill="#75b7ff" font-family="sans-serif" font-weight="700" font-size="19">TERRITORIO INN 2026</text>
+  <text x="195" y="99" fill="#fff" font-family="sans-serif" font-size="37" font-weight="800">Constelaciones</text>
+  <text x="196" y="132" fill="#afc7e7" font-family="sans-serif" font-size="19">Comuna 3 · Manrique, Medellín</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="60" viewBox="0 0 620 60" role="img" aria-labelledby="label">
+  <title id="label">Desarrollo web, automatización y datos</title>
+  <style>
+    @keyframes type { from { transform:scaleX(0) } to { transform:scaleX(1) } }
+    .typing { transform-origin:85px 0; animation:type 1.6s steps(37,end) both }
+    @media (prefers-reduced-motion:reduce) { .typing { animation:none } }
+  </style>
+  <defs><clipPath id="line"><rect x="85" y="0" width="450" height="60" class="typing"/></clipPath></defs>
+  <text x="310" y="37" clip-path="url(#line)" text-anchor="middle" fill="#4594fa" font-family="monospace" font-weight="700" font-size="20" textLength="450" lengthAdjust="spacingAndGlyphs">Desarrollo web / Automatización / Datos</text>
+</svg>
