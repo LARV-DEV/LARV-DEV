@@ -5,6 +5,8 @@
 
 [Proyectos](#proyectos) · [Reconocimientos](#reconocimientos) · [Herramientas](#herramientas) · [Trayectoria](#trayectoria) · [Actividad](#actividad)
 
+<a name="perfil"></a>
+
 ## ![Perfil](perfil.jpg)
 
 ```text
@@ -17,6 +19,8 @@ Soy **Luis Vanegas**, técnico en desarrollo de software en **Medellín, Colombi
 
 [Perfil personal](https://github.com/Luis-Vanegas) · [Portafolio](https://github.com/Luis-Vanegas/mi-portafolio) · [Correo](mailto:luis2020sj@gmail.com)
 
+<a name="proyectos"></a>
+
 ## ![Proyectos](proyectos.jpg)
 
 | Proyecto | Qué hace | Ver |
@@ -28,11 +32,15 @@ Soy **Luis Vanegas**, técnico en desarrollo de software en **Medellín, Colombi
 
 **En desarrollo** · Prototipo de visión por computador que usa la postura corporal para detectar caídas.
 
+<a name="reconocimientos"></a>
+
 ## ![Reconocimientos](reconocimientos.jpg)
 
 [![Primer puesto en Territorio INN 2026, Comuna 3 – Manrique, por Constelaciones](constelaciones-premio.svg)](https://territorio-inn-2026-manrique.vercel.app)
 
 **Primer puesto · Territorio INN 2026, Comuna 3 – Manrique.** Constelaciones nació para dar visibilidad a negocios y oficios de Manrique y facilitar que los vecinos los encuentren.
+
+<a name="herramientas"></a>
 
 ## ![Herramientas](herramientas.jpg)
 
@@ -42,11 +50,15 @@ Soy **Luis Vanegas**, técnico en desarrollo de software en **Medellín, Colombi
 | **Datos y automatización** | `Python` · `PostgreSQL` · `Supabase` · `Power Platform` |
 | **Despliegue y versiones** | `Vercel` · `Git` |
 
+<a name="trayectoria"></a>
+
 ## ![Trayectoria](trayectoria.jpg)
 
 - **Formación técnica.** Técnico en desarrollo de software.
 - **Trabajo aplicado.** Aplicaciones, automatizaciones y tableros con indicadores, alertas y mapas para dar seguimiento a programas y obras en Medellín.
 - **Aprendizaje práctico.** Prototipos de visión por computador y prácticas educativas de ciberseguridad.
+
+<a name="actividad"></a>
 
 ## ![Actividad](actividad.jpg)
 
