@@ -3,7 +3,7 @@
   <img width="690" src="larv-enfoque-animado.svg" alt="Inteligencia artificial aplicada, investigación técnica y ciberseguridad en formación" />
 </p>
 
-[IA e investigación](#ia) · [Ciberseguridad](#ciberseguridad) · [Tecnologías](#tecnologias) · [Repositorios](#repositorios)
+[IA e investigación](#ia) · [Ciberseguridad](#ciberseguridad) · [Tecnologías](#tecnologias) · [Actividad](#actividad) · [Repositorios](#repositorios)
 
 <a name="ia"></a>
 
@@ -34,8 +34,23 @@ Estoy empezando en ciberseguridad. Estoy reforzando fundamentos de redes, Linux 
 
 **8.º puesto en el CTF 2 de Ciberseguridad 360**, diciembre de 2026. El enlace lleva a la convocatoria del reto, publicada por MinTIC.
 
-**Hack The Box · En formación**  
-Estoy empezando en la plataforma. [Ruta oficial para principiantes en HTB](https://www.hackthebox.com/individuals/beginners)
+### Hack The Box
+
+[![Hack The Box · @LARV · Principiante · Nivel 4 · 750 XP en el último año](larv-htb.svg)](https://profile.hackthebox.com/profile/01a18d7b-aba6-702c-b6b8-3bcd8e4e73f5)
+
+[Ver perfil público de @LARV en Hack The Box](https://profile.hackthebox.com/profile/01a18d7b-aba6-702c-b6b8-3bcd8e4e73f5)
+
+<details>
+<summary>Ver progreso e insignias</summary>
+
+- **Rango:** Principiante.
+- **Nivel 4:** 183 de 240 XP en la barra de nivel.
+- **Actividad:** 750 XP ganados en el último año, según el perfil de diciembre de 2026.
+- **Insignias:** Cyber Starter, Todo está conectado y Académico.
+
+[Ver ruta oficial para principiantes](https://www.hackthebox.com/individuals/beginners)
+
+</details>
 
 <a name="tecnologias"></a>
 
@@ -50,6 +65,23 @@ Estoy empezando en la plataforma. [Ruta oficial para principiantes en HTB](https
 | **Datos y automatización** | `SQL` · `PostgreSQL` · `Supabase` · `Power Platform` |
 | **Entorno y despliegue** | `Git` · `GitHub` · `Vercel` |
 | **Ciberseguridad en formación** | `Linux` · `Redes` · `Seguridad web` · `Hack The Box` |
+
+<a name="actividad"></a>
+
+## Actividad en GitHub
+
+[![Animación de una rama de Git que recorre sus nodos](larv-git-traza.svg)](https://github.com/LARV-DEV#js-contribution-activity-description)
+
+**2 repositorios públicos · 2 estrellas recibidas** · Consulta del 14 de diciembre de 2026.
+
+[Ver contribuciones](https://github.com/LARV-DEV#js-contribution-activity-description) · [Ver repositorios públicos](https://github.com/LARV-DEV?tab=repositories)
+
+<details>
+<summary>Cómo uso este espacio</summary>
+
+Documento experimentos, herramientas y aprendizajes. En IA contrasto resultados con documentación y pruebas. En seguridad estoy construyendo fundamentos con plataformas de formación y retos CTF.
+
+</details>
 
 <a name="repositorios"></a>
 
