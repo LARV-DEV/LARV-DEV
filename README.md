@@ -89,7 +89,14 @@ Documento experimentos, herramientas y aprendizajes. En IA contrasto resultados 
 
 ![Proyectos](proyectos.jpg)
 
-Aquí publico proyectos, prototipos y notas técnicas. Al publicar un proyecto, documento su propósito, las tecnologías y cómo ponerlo en marcha.
+Esta cuenta concentra las **soluciones comerciales y de ciberseguridad** de LARV (actualmente en repositorios privados en desarrollo activo y validación con datos reales):
+
+| Línea | Proyectos (privados) | Enfoque |
+| --- | --- | --- |
+| **Ciberseguridad ofensiva y defensiva** | `LARVA` · `LARV Detector` | Pruebas de penetración automatizadas con controles OpSec, observabilidad de red en Windows, sensores pasivos en AWS y geolocalización 100 % offline |
+| **Visión por computador comercial** | `LARV Vision IA` | Fuego y humo, grietas en concreto, detección de caídas, conteo/aforo e incidentes viales (100 % licencias Apache 2.0 / MIT, privacidad por diseño) |
+
+> Para proyectos web, sector público y desarrollo personal, ver [@Luis-Vanegas](https://github.com/Luis-Vanegas).
 
 [Ver repositorios públicos de LARV-DEV](https://github.com/LARV-DEV?tab=repositories)
 
